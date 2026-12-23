@@ -46,9 +46,14 @@
 
 ## Open a connection
 
-Product Website: https://rikolab.com
+Recent Projects:
+- [OpenXPlay](https://openxplay.com): Enable CarPlay on head units that do not support it. More than 10k users.
+
+Past Projets: https://rikolab.com
 
 Wechat: riko2chen
 
 X: https://x.com/rikolabdotcom
+
+Email: symeonchen@gmail.com
 
